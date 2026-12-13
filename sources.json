@@ -1,0 +1,26 @@
+{
+  "max_per_source": 6,
+  "feeds": [
+    {"section": "World & US", "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+    {"section": "World & US", "name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml"},
+    {"section": "World & US", "name": "NDTV World", "url": "https://feeds.feedburner.com/ndtvnews-world-news"},
+    {"section": "Chicago", "name": "Chicago Sun-Times", "url": "https://chicago.suntimes.com/rss/index.xml"},
+    {"section": "Chicago", "name": "Chicago area (Google News)", "url": "https://news.google.com/rss/search?q=Chicago+OR+Niles+Illinois+when:1d&hl=en-US&gl=US&ceid=US:en"},
+    {"section": "India", "name": "NDTV India", "url": "https://feeds.feedburner.com/ndtvnews-india-news"},
+    {"section": "India", "name": "Republic", "url": "https://news.google.com/rss/search?q=site:republicworld.com+India+when:1d&hl=en-IN&gl=IN&ceid=IN:en"},
+    {"section": "Andhra Pradesh", "name": "The Hindu AP", "url": "https://www.thehindu.com/news/national/andhra-pradesh/feeder/default.rss"},
+    {"section": "Andhra Pradesh", "name": "Andhra Pradesh (Google News)", "url": "https://news.google.com/rss/search?q=%22Andhra+Pradesh%22+when:1d&hl=en-IN&gl=IN&ceid=IN:en"}
+  ],
+  "youtube": [
+    {"name": "The Jaipur Dialogues"},
+    {"name": "PGurus"},
+    {"name": "DEF Talks"},
+    {"name": "The Alternate Media"},
+    {"name": "Ghoomta Aaina"},
+    {"name": "The Abhishek Tiwari Show"},
+    {"name": "Bharat Vichar Plus"},
+    {"name": "Harsh Global"},
+    {"name": "Raka Lokam"},
+    {"name": "Prem Talks"}
+  ]
+}
